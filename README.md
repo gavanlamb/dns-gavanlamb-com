@@ -1,8 +1,6 @@
-# DNS cupel.com.au
+# DNS gavanlamb.com
 
 [![Integrate](https://github.com/gavanlamb/dns-gavanlamb-com/actions/workflows/integrate.yml/badge.svg?branch=main)](https://github.com/gavanlamb/dns-gavanlamb-com/actions/workflows/integrate.yml?query=branch%3Amain)
-
-DNS settings for the Cupel entity
 
 ## Zones
 | Environment File              | Workspace Name                 |
