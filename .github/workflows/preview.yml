@@ -1,0 +1,17 @@
+name: Preview
+
+on:
+  pull_request:
+    types:
+      - opened
+      - reopened
+      - synchronize
+
+concurrency:
+  cancel-in-progress: false
+  group: '${{ github.workflow }}-${{ github.ref_name }}'
+
+jobs:
+  version:
+    name: Version
+    uses: cupel-co/workflows/.github/workflows/version.generate.yml@90206ef2c0f1c41fc9166fff3dba678e66277667
