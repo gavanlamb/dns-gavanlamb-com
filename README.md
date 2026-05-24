@@ -5,11 +5,11 @@
 DNS settings for the Cupel entity
 
 ## Zones
-| Environment File              | Workspace Name                |
-|-------------------------------|-------------------------------|
-| `variables/cicd.tfvars`       | `dns-cupel-com-au-cicd`       |
-| `variables/preview.tfvars`    | `dns-cupel-com-au-preview`    |
-| `variables/test.tfvars`       | `dns-cupel-com-au-test`       |
-| `variables/staging.tfvars`    | `dns-cupel-com-au-staging`    | 
-| `variables/production.tfvars` | `dns-cupel-com-au-production` |
+| Environment File              | Workspace Name                 |
+|-------------------------------|--------------------------------|
+| `variables/cicd.tfvars`       | `dns-gavanlamb-com-cicd`       |
+| `variables/preview.tfvars`    | `dns-gavanlamb-com-preview`    |
+| `variables/test.tfvars`       | `dns-gavanlamb-com-test`       |
+| `variables/staging.tfvars`    | `dns-gavanlamb-com-staging`    | 
+| `variables/production.tfvars` | `dns-gavanlamb-com-production` |
  
