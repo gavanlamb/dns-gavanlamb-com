@@ -1,19 +1,15 @@
-# Routes - gavanlamb.com
-Routes that that do not belong to Terraform provisioned resources
+# DNS cupel.com.au
 
-## Environments
-| Environment | Workspace                       | Domain Name                    |
-|:------------|:--------------------------------|:-------------------------------|
-| Production  | routes-gavanlamb-com-production | [gavanlamb.com](gavanlamb.com) |
+[![Integrate](https://github.com/gavanlamb/dns-gavanlamb-com/actions/workflows/integrate.yml/badge.svg?branch=main)](https://github.com/gavanlamb/dns-gavanlamb-com/actions/workflows/integrate.yml?query=branch%3Amain)
 
-## Apply Changes
-1. `terraform init`
-2. `terraform workspace new routes-gavanlamb-com-production`
-3. `terraform plan`
-4. `terraform apply` and `yes`
+DNS settings for the Cupel entity
 
-
-
-
-
-
+## Zones
+| Environment File              | Workspace Name                |
+|-------------------------------|-------------------------------|
+| `variables/cicd.tfvars`       | `dns-cupel-com-au-cicd`       |
+| `variables/preview.tfvars`    | `dns-cupel-com-au-preview`    |
+| `variables/test.tfvars`       | `dns-cupel-com-au-test`       |
+| `variables/staging.tfvars`    | `dns-cupel-com-au-staging`    | 
+| `variables/production.tfvars` | `dns-cupel-com-au-production` |
+ 
